@@ -1,0 +1,14 @@
+
+def table_creation():
+    rows = int(input("Enter how many rows you would like: "))
+    for x in range(rows):
+        for y in range(rows):
+            if (x == y):
+                print(x,end= " ")
+            elif(x != y):
+                function = (2 * x - y) % rows
+                print(function,end = " ")
+        print()
+
+
+table_creation()
